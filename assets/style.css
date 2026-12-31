@@ -1,4 +1,4 @@
-:root { --bg:#0B0E14; --text:#7FD962; --link:#53BDFA; --muted:#8a8a8a; }
+:root { --bg:#0b0e14; --text:#7fd962; --link:#53bdfa; --muted:#8a8a8a; }
 @media { :root { --bg:#171513; --text:#eee8df; --link:#ffb08a; --muted:#aaa299; } }
 * { box-sizing: border-box; }
 body { margin:0 auto; max-width:42rem; padding:1.5rem 1rem; background:var(--bg); color:var(--text); font:1.125rem/1.6 "Lucida Console", monospace; }
