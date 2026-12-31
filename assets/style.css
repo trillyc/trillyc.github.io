@@ -1,5 +1,4 @@
-:root { --bg:#0b0e14; --text:#7fd962; --link:#53bdfa; --muted:#8a8a8a; }
-@media { :root { --bg:#171513; --text:#eee8df; --link:#ffb08a; --muted:#aaa299; } }
+@media { :root { --bg:#0b0e14; --text:#7fd962; --link:#53bdfa; --muted:#8a8a8a; } }
 * { box-sizing: border-box; }
 
 body { 
