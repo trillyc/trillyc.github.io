@@ -15,9 +15,9 @@ body {
 
 @media (min-width: 48rem) {
   body {
-    max-width: 60rem;
+    max-width: 64rem;
     display: grid;
-    grid-template-columns: 11rem minmax(0, 1fr);
+    grid-template-columns: 16rem minmax(0, 1fr);
     grid-template-rows: auto 1fr;
     column-gap: 3rem;
     align-content: start;
