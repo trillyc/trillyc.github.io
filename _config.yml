@@ -1,0 +1,11 @@
+title: Trilly Chatterjee
+description: Trilly's personal website.
+url: https://trillyc.github.io
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }

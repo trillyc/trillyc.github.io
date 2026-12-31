@@ -1,0 +1,9 @@
+---
+title: Writing
+permalink: /writing/
+---
+<h1>Writing</h1>
+<p><a href="/topics/">Browse by topic</a></p>
+<ul>{% for p in site.posts %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a> <span class="meta">{{ p.date | date: "%-d %b %Y" }}</span></li>{% endfor %}
+</ul>

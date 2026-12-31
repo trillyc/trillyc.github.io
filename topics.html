@@ -1,0 +1,9 @@
+---
+title: Topics
+permalink: /topics/
+---
+<h1>Topics</h1>
+{% for tag in site.tags %}
+<h2 id="{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
+<ul>{% for p in tag[1] %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+{% endfor %}

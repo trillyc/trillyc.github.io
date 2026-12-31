@@ -1,0 +1,19 @@
+---
+title: Search
+permalink: /search/
+---
+<h1>Search</h1>
+<label for="q">Search my writing</label>
+<input id="q" type="search">
+<p id="status" aria-live="polite"></p>
+<ul id="results">{% for p in site.posts %}
+  <li data-text="{{ p.title | append: ' ' | append: p.content | strip_html | downcase | escape }}" hidden><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}
+</ul>
+<script>
+  const items = [...document.querySelectorAll('#results li')];
+  document.getElementById('q').addEventListener('input', e => {
+    const term = e.target.value.trim().toLowerCase();
+    items.forEach(li => li.hidden = !term || !li.dataset.text.includes(term));
+    document.getElementById('status').textContent = term ? items.filter(li => !li.hidden).length + ' found' : '';
+  });
+</script>
