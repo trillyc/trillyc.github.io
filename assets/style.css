@@ -29,7 +29,8 @@ body {
     justify-content: flex-start;
     border-bottom: 0;
   }
-  nav { flex-direction: column; gap: .5rem; }
   main { grid-column: 2; grid-row: 1; }
   footer { grid-column: 2; grid-row: 2; }
 }
+
+nav { flex-direction: column; gap: .5rem; }
