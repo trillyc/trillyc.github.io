@@ -1,3 +1,11 @@
+[aria-current] { font-weight: bold; text-decoration: none; }
+.name { font-weight: bold; text-decoration: none; }
+img, iframe { max-width: 100%; }
+img { height: auto; }
+iframe { width: 100%; aspect-ratio: 16/9; border: 0; }
+.meta, footer { color: var(--muted); font-size: .95rem; }
+input { width: 100%; font: inherit; padding: .5rem; }
+
 @media { :root { --bg:#0b0e14; --text:#7fd962; --link:#53bdfa; --muted:#8a8a8a; } }
 * { box-sizing: border-box; }
 
@@ -33,4 +41,4 @@ body {
   footer { grid-column: 2; grid-row: 2; }
 }
 
-nav { flex-direction: column; gap: .5rem; }
+nav { display: flex; flex-direction: column; gap: .5rem; }
